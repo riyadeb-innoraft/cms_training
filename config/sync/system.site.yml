@@ -6,8 +6,8 @@ name: 'Drupal Training'
 mail: riya.deb@innoraft.com
 slogan: 'The best place to understand Drupal concepts'
 page:
-  403: ''
-  404: ''
+  403: /node/1
+  404: /node/2
   front: /node
 admin_compact_mode: false
 weight_select_max: 100
