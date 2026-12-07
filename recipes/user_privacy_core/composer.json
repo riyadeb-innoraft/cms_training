@@ -1,0 +1,10 @@
+{
+  "name": "drupal/user_privacy_core",
+  "description": "A Drupal recipe that restricts username visibility to administrators.",
+  "type": "drupal-recipe",
+  "license": ["GPL-2.0-or-later"],
+  "require": {
+    "drupal/view_usernames": "^1.0",
+    "drupal/core": "^10.3 || ^11.0"
+  }
+}
