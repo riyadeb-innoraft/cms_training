@@ -1,0 +1,27 @@
+uuid: a172ce79-4d2d-464a-b890-9f60ec412188
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_options
+field_name: field_options
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: one
+      label: 'option 1'
+    -
+      value: two
+      label: 'option 2'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

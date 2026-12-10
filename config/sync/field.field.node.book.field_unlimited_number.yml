@@ -1,0 +1,23 @@
+uuid: 6a438f65-1b2e-4d8d-b648-948cd5e06bb3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unlimited_number
+    - node.type.book
+id: node.book.field_unlimited_number
+field_name: field_unlimited_number
+entity_type: node
+bundle: book
+label: unlimited_number
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

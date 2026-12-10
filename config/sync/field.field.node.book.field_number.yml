@@ -1,0 +1,23 @@
+uuid: cb82aef7-f73d-4661-97f7-45a2846a6bac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_number
+    - node.type.book
+id: node.book.field_number
+field_name: field_number
+entity_type: node
+bundle: book
+label: number
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

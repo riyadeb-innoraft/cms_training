@@ -1,0 +1,21 @@
+uuid: 03104a84-7a13-4557-bcaa-498ae0cc434f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_options
+    - node.type.book
+  module:
+    - options
+id: node.book.field_options
+field_name: field_options
+entity_type: node
+bundle: book
+label: options
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

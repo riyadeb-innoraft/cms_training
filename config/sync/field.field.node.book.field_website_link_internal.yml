@@ -1,0 +1,23 @@
+uuid: b0bf1cd6-15c8-4ab4-96b4-f277ebea6e8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_website_link_internal
+    - node.type.book
+  module:
+    - link
+id: node.book.field_website_link_internal
+field_name: field_website_link_internal
+entity_type: node
+bundle: book
+label: 'Website link - Internal'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 1
+field_type: link

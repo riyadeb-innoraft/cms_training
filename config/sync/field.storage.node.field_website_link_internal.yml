@@ -1,0 +1,19 @@
+uuid: 4caa914a-f2d8-40b0-b205-b9a71525c0c9
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_website_link_internal
+field_name: field_website_link_internal
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

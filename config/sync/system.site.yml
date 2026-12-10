@@ -3,13 +3,13 @@ _core:
 langcode: en
 uuid: 961fd7d0-7e3b-4132-97b4-b689d0860b6e
 name: 'Drupal Training'
-mail: riya.deb@innoraft.com
+mail: riya.deb@gmail.com
 slogan: 'The best place to understand Drupal concepts'
 page:
-  403: /node/1
-  404: /node/2
+  403: /403-access-denied
+  404: /404-not-found
   front: /node
 admin_compact_mode: false
 weight_select_max: 100
 default_langcode: en
-mail_notification: null
+mail_notification: ''

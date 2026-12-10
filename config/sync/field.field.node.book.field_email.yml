@@ -1,0 +1,21 @@
+uuid: cbb62bad-77f4-423c-b2d0-13c7f8896afc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_email
+    - node.type.book
+id: node.book.field_email
+field_name: field_email
+entity_type: node
+bundle: book
+label: email
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: example@example.com
+default_value_callback: ''
+settings: {  }
+field_type: email

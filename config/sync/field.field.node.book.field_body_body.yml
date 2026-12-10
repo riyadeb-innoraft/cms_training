@@ -1,0 +1,24 @@
+uuid: 49e18aac-5bca-468b-ae55-a70e2cdb8449
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body_body
+    - filter.format.basic_html
+    - node.type.book
+  module:
+    - text
+id: node.book.field_body_body
+field_name: field_body_body
+entity_type: node
+bundle: book
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long
